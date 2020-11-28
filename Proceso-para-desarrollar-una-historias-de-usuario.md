@@ -128,3 +128,7 @@ Definir los **criterios a seguir en cada fase del desarrollo de una historia de 
 1. Manual de Usuario
 2. Matriz de Trazabilidad
 3. Historia de usuario implementada
+
+***
+
+Versión 1.0
