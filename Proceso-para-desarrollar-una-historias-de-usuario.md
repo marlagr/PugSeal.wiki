@@ -32,49 +32,34 @@ Definir los **criterios a seguir en cada fase del desarrollo de una historia de 
          <td>REQM</td>
     </tr>
     <tr>
-      <td rowspan="4">Análisis</td>
-        <td>Presenta el flujo de la historia de usuario utilizando una herramienta de ingeniería de software (véase diagramas de actividad y secuencia). Revisa el  <a href="https://drive.google.com/drive/folders/10Nt2BROFyCOXq1syvxibClg_ith0-688?usp=sharing">Checklist de flujo de historias de usuario.</a></td>
+      <td rowspan="3">Análisis</td>
+        <td>Presenta el flujo de la historia de usuario utilizando una herramienta de ingeniería de software (véase diagramas de actividad y secuencia). Revisa el  <a href="https://docs.google.com/spreadsheets/d/1N_Co0-Jj21QWI_XME_h3kM-z37MwIO99N-ZEVFEKSSk/edit?usp=sharing">Checklist de diagramas de actividad.</a></td>
         <td>Responsable de US</td>
          <td>REQM</td>
     </tr>
         <tr>
-        <td>Define los criterios de aceptación. Revisa el <a href="https://docs.google.com/spreadsheets/d/199k2sV9CYxkGvnFleYKxGNpKq-nYXlUUJmBrlzlBd9Y/edit?usp=sharing">Checklist de criterios de aceptación.</a></td>
+        <td>Define los criterios de aceptación. Revisa el <a href="https://docs.google.com/spreadsheets/d/1N_Co0-Jj21QWI_XME_h3kM-z37MwIO99N-ZEVFEKSSk/edit?usp=sharing">Checklist de criterios de aceptación.</a></td>
          <td>Responsable de US</td>
          <td>REQM</td>
      </tr>
     <tr>
-         <td>Valida el análisis con el PO.</td>
-         <td>Responsable de US</td>
-         <td>REQM</td>
-    </tr>
-        <tr>
-         <td>Valida el análisis con el cliente.</td>
+         <td>Valida el análisis con el PO. En caso de encontrar algún defecto regístralo en el log de defectos.</td>
          <td>Responsable de US</td>
          <td>REQM</td>
     </tr>
      <tr>
-         <td rowspan="4">Diseño</td>
-         <td>Diseña los Wireframes de la historia de usuario. Revisa el <a href="https://docs.google.com/spreadsheets/d/15YGs0mMIunJG8mqK2g3gB7iCd5M07IrSBZoRFmuA_P8/edit?usp=sharing">Checklist de diagramas de Wireframes.</a></td>
+         <td rowspan="2">Diseño</td>
+         <td>Diseña los Wireframes de la historia de usuario. Revisa el <a href="https://docs.google.com/spreadsheets/d/1N_Co0-Jj21QWI_XME_h3kM-z37MwIO99N-ZEVFEKSSk/edit?usp=sharing">Checklist de Wireframes.</a></td>
          <td>Responsable de US</td>
          <td>REQM</td>
     </tr>
     <tr>
-         <td>Diseña los Mock-ups d ela historia de usuario.</td>
+         <td>Valida los diseño con el PO.  En caso de encontrar algún defecto regístralo en el log de defectos.</td>
          <td>Responsable de US</td>
          <td>REQM</td>
     </tr>
     <tr>
-         <td>Valida los diseño con el PO.</td>
-         <td>Responsable de US</td>
-         <td>REQM</td>
-    </tr>
-        <tr>
-         <td>Valida el diseño con el Cliente.</td>
-         <td>Responsable de US</td>
-         <td>REQM</td>
-    </tr>
-    <tr>
-         <td rowspan="4">Implementación</td>
+         <td rowspan="5">Implementación</td>
          <td>Define la entidad y sus atributos en el diagrama MER.</td>
          <td>Responsable de US</td>
          <td>REQM</td>
@@ -94,14 +79,19 @@ Definir los **criterios a seguir en cada fase del desarrollo de una historia de 
                   <td>Responsable de US</td>
          <td>REQM</td>
     </tr>
+        <tr>
+         <td>Verifica la implementación con la <a href="https://docs.google.com/spreadsheets/d/1q-SjC4gj9X4_DL2qxXfhUKVq4J5odkJlyza0gS9D0AE/edit#gid=1461386475">Checklist de verificación de código</a>. En caso de encontrar algún defecto regístralo en el log de defectos.</td>
+                  <td>Responsable de US</td>
+         <td>REQM</td>
+    </tr>
     <tr>
          <td rowspan="2">Pruebas</td>
-         <td>Realiza las pruebas unitarias.</td>
+         <td>Realiza las pruebas unitarias. En caso de encontrar algún defecto regístralo en el log de defectos.</td>
          <td>Responsable de US</td>
          <td>REQM</td>
     </tr>
     <tr>
-         <td>Realiza las pruebas de usabilidad.</td>
+         <td>Realiza las pruebas de usabilidad. En caso de encontrar algún defecto regístralo en el log de defectos.</td>
          <td>Responsable de US</td>
          <td>REQM</td>
     </tr>
@@ -131,4 +121,4 @@ Definir los **criterios a seguir en cada fase del desarrollo de una historia de 
 
 ***
 
-Versión 1.0
+Versión 1.1
