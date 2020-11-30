@@ -15,3 +15,8 @@ Durante el transcurso de este semestre I, el departamento NOVA estuvo desarrolla
 
 ### Visión
  “PugSeal como empresa formará parte de una transformación digital de alto nivel que le permitirá mejorar la gestión de procesos de auditoría y calidad.”
+
+## Contenido
+|Elemento|Descripción|
+|---|---|
+|Verificación  Validación|Pruebas realizadas tanto por el desarrollador así como por alguien externo, para revisar las inconsistencias o incorformidades de acuerdo a la [guía de verificación y validación de productos.](https://github.com/novaDepto/Nova/wiki/Gu%C3%ADa-de-verificaci%C3%B3n-y-validaci%C3%B3n-de-productos)|
