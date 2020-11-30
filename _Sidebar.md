@@ -7,5 +7,5 @@
 ***
 ### Guías
 *** 
-* [\[CAN-GUI-01\] Handbook de arquitectura] https://github.com/AlonsoOropeza/PugSeal/wiki/Handbook-de-Arquitectura
+* [\[CAN-GUI-01\] Handbook de arquitectura] (https://github.com/AlonsoOropeza/PugSeal/wiki/Handbook-de-Arquitectura)
 ***
