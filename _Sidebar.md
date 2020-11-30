@@ -3,9 +3,9 @@
 ### Procesos
 ***
 * [\[CAN-PRO-01\] Proceso para desarrollar una historias de usuario](https://github.com/AlonsoOropeza/PugSeal/wiki/Proceso-para-desarrollar-una-historias-de-usuario)
-
 ### Diagramas
-
-###Guías 
+***
+### Guías
+*** 
 * [\[CAN-GUI-01\] https://github.com/AlonsoOropeza/PugSeal/wiki/Handbook-de-Arquitectura
 ***
